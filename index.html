@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loving Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Loving Home</h1>
+    <p>موقع بسيط لرعاية الحيوانات الأليفة</p>
+  </header>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="gallery.html">المعرض</a>
+    <a href="contact.html">تواصل</a>
+    <a href="packages.html">الحزم</a>
+  </nav>
+<div class="tools">
+  <button onclick="zoomIn()">تكبير +</button>
+  <button onclick="zoomOut()">تصغير -</button>
+  <button onclick="toggleContrast()">تباين</button>
+  <button onclick="toggleLanguage()">ترجمة</button>
+</div>
+  <div class="container">
+
+    <div class="section">
+      <h2>مرحبا بكم في Loving Home</h2>
+      <p>
+        هذا موقع بسيط للتعريف بخدمات رعاية الحيوانات الأليفة.
+        نحن نهتم بالكلاب والقطط ونوفر لهم الراحة والأمان.
+      </p>
+
+      <img class="hero-img" src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1200&q=80" alt="dog">
+    </div>
+
+    <div class="section">
+      <h2>الفيديو التعريفي</h2>
+      <p>هذا فيديو بسيط عن الموقع والخدمات.</p>
+
+      <video controls>
+        <source src="video.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو
+      </video>
+    </div>
+
+    <div class="section">
+      <h2>الخدمات</h2>
+
+      <div class="card">
+        <h3>إقامة الحيوانات</h3>
+        <p>نوفر مكانًا مريحًا وآمنًا للحيوانات الأليفة.</p>
+      </div>
+
+      <div class="card">
+        <h3>متابعة يومية</h3>
+        <p>نهتم بالنظافة والطعام والراحة بشكل يومي.</p>
+      </div>
+
+      <div class="card">
+        <h3>منطقة لعب</h3>
+        <p>مساحة مناسبة للعب والحركة والنشاط.</p>
+      </div>
+    </div>
+<script src="script.js"></script>
+  </div>
+
+</body>
+</html>
